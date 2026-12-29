@@ -1,0 +1,136 @@
+﻿figure,use,section,file,folder,draft caption,why in the thesis,status
+Figure 3.1,main text,3,M00c_study_area,G:\Research_Projects\Mphil\Output_Observers\maps,"Study area, maritime zones and fishing positions of the observed gillnet vessels with yellowfin, 2012/13-2017/18.",study area,copied
+Figure 3.2,main text,3,M08_landing_ports,G:\Research_Projects\Mphil\Output_Observers\maps,Main landing ports of the observed fleet.,fleet and landings,copied
+Figure 3.3,main text,3,L02_F01_SFL_CFL,G:\Research_Projects\Mphil\Output_Lab\Figures,Straight fork length vs curved fork length (laboratory): the conversion applied to all crew-recorded lengths.,length conversion used everywhere,copied
+Figure 4.1,main text,4.1,F11_effort_by_fishing_season,G:\Research_Projects\Mphil\Output_Observers\figures,"Observed vessels, trips and fishing days by fishing season (Aug-May).",observer coverage,copied
+Figure 4.2,main text,4.1,F12_fishing_days_season_month,G:\Research_Projects\Mphil\Output_Observers\figures,Observed fishing days by fishing season and month (June-July closed).,seasonal coverage,copied
+Figure 4.3,main text,4.1,M05_fishing_days_grid,G:\Research_Projects\Mphil\Output_Observers\maps,Observed fishing days per 0.5° cell (log scale).,spatial effort,copied
+Figure 4.4,main text,4.1,C_F07_catch_by_calendar_year,G:\Research_Projects\Mphil\Output_Observers\figures,Yellowfin caught (numbers) by the observed vessels per calendar year; hatched = part-year. Not raised to the fleet.,yearly catch for comparison with IOTC,copied
+Figure 4.5,main text,4.1,C_M11_catch_by_calendar_year_1deg,G:\Research_Projects\Mphil\Output_Observers\maps,Yellowfin caught (numbers) by the observed vessels per 1° cell and calendar year.,where the catch came from each year,copied
+Figure 4.6,main text,4.1,F18_sampling_intensity_fish_per_1000kg,G:\Research_Projects\Mphil\Output_Observers\figures,"Fish measured per 1,000 kg of yellowfin catch by season and quarter, against the IOTC minimum (1 fish per 1,000 kg).",sampling intensity behind the raising,copied
+Figure 4.7,main text,4.1,W_F05_reported_vs_length_based_catch,G:\Research_Projects\Mphil\Output_Observers\figures,"Crew-reported catch weight vs weight calculated from length (laboratory LWR), kg.",crew weights biased low: why numbers are used,copied
+Figure 4.8,main text,4.2,F01_LF_overall,G:\Research_Projects\Mphil\Output_Observers\figures,"Fork length frequency, all seasons: catch-weighted (bars) and unweighted (outline); dashed line L50 = 101.7 cm FL.",objective 1,copied
+Figure 4.9,main text,4.2,F19_weighting_comparison,G:\Research_Projects\Mphil\Output_Observers\figures,Juvenile share of the catch by fishing season under the three weightings.,weighting choice is a main result,copied
+Figure 4.10,main text,4.2,F02b_catch_at_length_by_fishing_season,G:\Research_Projects\Mphil\Output_Observers\figures,"Catch-at-length by fishing season, split at L50.",objective 1 by season,copied
+Figure 4.11,main text,4.2,F03_LF_by_monsoon_season,G:\Research_Projects\Mphil\Output_Observers\figures,Fork length frequency by monsoon season.,seasonal pattern,copied
+Figure 4.12,main text,4.2,F14_LF_by_month_all_years,G:\Research_Projects\Mphil\Output_Observers\figures,"Fork length frequency by month, all seasons pooled.",monthly modes (recruitment of small fish),copied
+Figure 4.13,main text,4.3,F21_length_model_adjusted_means,G:\Research_Projects\Mphil\Output_Observers\figures,"Length model: raw and adjusted mean FL by fishing season, month and maritime zone.","objective 3, effects separated",copied
+Figure 4.14,main text,4.3,F22_length_model_effects_and_trend,G:\Research_Projects\Mphil\Output_Observers\figures,Length model: partial R² of each factor and the season trend with and without vessel (CR1 95% CI; wild cluster bootstrap p in T09g).,trend inference,copied
+Figure 4.15,main text,4.3,M03_mean_FL_grid,G:\Research_Projects\Mphil\Output_Observers\maps,Catch-weighted mean fork length per 0.5° cell.,spatial size pattern,copied
+Figure 4.16,main text,4.3,M04_pct_below_L50_grid,G:\Research_Projects\Mphil\Output_Observers\maps,Juveniles (< L50) as % of the catch per 0.5° cell.,juvenile grounds,copied
+Figure 4.17,main text,4.3,C_F06_size_categories_by_maritime_zone,G:\Research_Projects\Mphil\Output_Observers\figures,Size categories of the catch by maritime zone (catch-weighted).,"management zones (EEZ, territorial sea, high seas)",copied
+Figure 4.18,main text,4.4,R07_F02_Rn_response_surface_TropFishR,G:\Research_Projects\Mphil\Output_R\figures,ELEFAN score surface over Linf and K (TropFishR) with published growth parameters: growth is not identifiable from these data.,why published growth is used,copied
+Figure 4.19,main text,4.4,A_F03_modal_progression,G:\Research_Projects\Mphil\Output_Observers\figures,Monthly length modes and the growth predicted by each published curve.,check of Farley et al. (2023) growth,copied
+Figure 4.20,main text,4.4,A_F04_age_composition_by_curve,G:\Research_Projects\Mphil\Output_Observers\figures,Age composition of the catch by growth curve and weighting (cohort slicing).,age depends on the growth curve,copied
+Figure 4.21,main text,4.5,L03_F01_LWR,G:\Research_Projects\Mphil\Output_Lab\Figures,Length-weight relationship of laboratory yellowfin (SFL 38-96.5 cm).,LWR used for all weights,copied
+Figure 4.22,main text,4.5,L05_F01_LWR_vs_published,G:\Research_Projects\Mphil\Output_Lab\Figures,Laboratory LWR compared with published Indian Ocean relationships.,validation of the LWR,copied
+Figure 4.23,main text,4.5,TH_F01_observed_catch_vs_lab_sample_lengths,G:\Research_Projects\Mphil\Output_Observers\figures,"Fork length of the observed catch (catch-weighted, bars) and of the laboratory sample (line; port sampling at Karachi Fish Harbour, the smallest yellowfin landed on each sampling day). Grey band = laboratory length range, where the laboratory LWR applies; almost no laboratory fish reach L50, so laboratory maturity cannot estimate L50.",links the lab sample to the catch,copied
+Figure 4.24,main text,4.5,L05_F03_observer_weight_ratio,G:\Research_Projects\Mphil\Output_Lab\Figures,"Crew-recorded catch weight divided by predicted weight, by number of fish per catch record (blue: laboratory LWR, fully measured records inside the laboratory length range; grey: Kaymaram et al. 2014, all records). Recorded weights are close to predicted for single fish and fall further below it as records hold more fish.",why catch rates are given in numbers,copied
+Figure 4.25,main text,4.6,H_F01_catch_curve,G:\Research_Projects\Mphil\Output_Observers\figures,"Length-converted catch curve (catch-weighted, Farley growth): Z, M, F and E.",total mortality,copied
+Figure 4.26,main text,4.6,H_F04_Z_and_E_across_runs,G:\Research_Projects\Mphil\Output_Observers\figures,Z (95% CI) and E across the main and sensitivity runs.,robustness of Z and E,copied
+Figure 4.27,main text,4.6,R14_BLICC_MAIN_fit,G:\Research_Projects\Mphil\Output_R\figures,BLICC main run: observed and expected length frequency.,model fit,copied
+Figure 4.28,main text,4.6,R14_BLICC_MAIN_selectivity,G:\Research_Projects\Mphil\Output_R\figures,BLICC main run: estimated gillnet selectivity.,selectivity,copied
+Figure 4.29,main text,4.6,H_F05_BLICC_sensitivity_runs,G:\Research_Projects\Mphil\Output_Observers\figures,"BLICC F/K and SPR of the observed catch across runs (MAIN with 90% credible interval; others posterior modes). Local, equilibrium values: not stock status.",sensitivity in one figure,copied
+Figure 4.30,main text,4.7,F10c_froese_indicators_CI,G:\Research_Projects\Mphil\Output_Observers\figures,"Froese indicators (Pmat, Popt, Pmega) with bootstrap 95% CI and targets.",indicators,copied
+Figure 4.31,main text,4.7,F10d_juvenile_share_by_fishing_season,G:\Research_Projects\Mphil\Output_Observers\figures,Juvenile share of the catch by fishing season with 95% CI.,juvenile catch over time,copied
+Figure 4.32,main text,4.7,F10e_length_based_indicators_traffic_light,G:\Research_Projects\Mphil\Output_Observers\figures,Length-based indicators against reference points (ICES WKLIFE; Froese 2004).,summary for management,copied
+Figure 4.33,main text,4.8,C_F05_nominal_vs_standardised_cpue,G:\Research_Projects\Mphil\Output_Observers\figures,"Nominal and standardised (delta-lognormal) CPUE in numbers per set, relative to the mean; open points: < 6 vessels.",catch rate of the observed fleet,copied
+Figure 4.34,main text,4.8,C_M03_cpue_numbers_1deg,G:\Research_Projects\Mphil\Output_Observers\maps,Yellowfin per set (numbers) per 1° cell.,where catch rates are high,copied
+Figure 4.35,main text,4.9,L01_F02_length_range,G:\Research_Projects\Mphil\Output_Lab\Figures,"Length distribution of laboratory yellowfin (port sampling at Karachi Fish Harbour; the smallest yellowfin landed on each sampling day were selected, so the sample is size-targeted, not random).",lab sample,copied
+Figure 4.36,main text,4.9,L03_F03_Kn_by_month,G:\Research_Projects\Mphil\Output_Lab\Figures,Relative condition (Kn) of laboratory yellowfin by month.,condition,copied
+Figure 4.37,main text,4.9,L04_F01_sex_ratio_month,G:\Research_Projects\Mphil\Output_Lab\Figures,Sex ratio by month (95% CI).,reproduction,copied
+Figure 4.38,main text,4.9,L04_F02_maturity_month,G:\Research_Projects\Mphil\Output_Lab\Figures,Maturity stages by month (macroscopic).,reproduction,copied
+Figure 4.39,main text,4.9,L04_F03_GSI_month,G:\Research_Projects\Mphil\Output_Lab\Figures,Gonadosomatic index by month.,spawning season,copied
+Figure 5.1,main text,5,L_F02_growth_curves_literature,G:\Research_Projects\Mphil\Output_Observers\figures,Growth curves: published studies and this study.,growth in context,copied
+Figure 5.2,main text,5,L_F03_mortality_comparison,G:\Research_Projects\Mphil\Output_Observers\figures,Z and E: this study and published studies.,mortality in context,copied
+Figure 5.3,main text,5,L05_F02_b_comparison,G:\Research_Projects\Mphil\Output_Lab\Figures,Length-weight exponent b: laboratory vs published studies.,LWR in context,copied
+Figure A.1,appendix,Appendix,QC_digit_preference,G:\Research_Projects\Mphil\Output_Observers\figures,Digit preference in recorded lengths.,supporting check / sensitivity,copied
+Figure A.2,appendix,Appendix,QC_F02_within_day_records_and_raising,G:\Research_Projects\Mphil\Output_Observers\figures,Records per vessel-day and raising factors.,supporting check / sensitivity,copied
+Figure A.3,appendix,Appendix,F13_trip_timeline_by_vessel,G:\Research_Projects\Mphil\Output_Observers\figures,Observed trips per vessel.,supporting check / sensitivity,copied
+Figure A.4,appendix,Appendix,M06_fishing_days_by_season,G:\Research_Projects\Mphil\Output_Observers\maps,Fishing positions by fishing season.,supporting check / sensitivity,copied
+Figure A.5,appendix,Appendix,M07_fishing_days_by_maritime_zone,G:\Research_Projects\Mphil\Output_Observers\maps,Fishing positions by maritime zone.,supporting check / sensitivity,copied
+Figure A.6,appendix,Appendix,M_QC_position_checks_and_corrections,G:\Research_Projects\Mphil\Output_Observers\maps,Position checks and corrections.,supporting check / sensitivity,copied
+Figure A.7,appendix,Appendix,C_M01_effort_sets_1deg,G:\Research_Projects\Mphil\Output_Observers\maps,Observed sets per 1° cell (IOTC grid).,supporting check / sensitivity,copied
+Figure A.8,appendix,Appendix,C_M07_size_sampling_5deg,G:\Research_Projects\Mphil\Output_Observers\maps,Fish measured per 5° cell (IOTC size grid).,supporting check / sensitivity,copied
+Figure A.9,appendix,Appendix,C_M10_catch_by_quarter_1deg,G:\Research_Projects\Mphil\Output_Observers\maps,Yellowfin caught (numbers) by the observed vessels per 1° cell and calendar quarter.,supporting check / sensitivity,copied
+Figure A.10,appendix,Appendix,F02_LF_by_fishing_season,G:\Research_Projects\Mphil\Output_Observers\figures,Fork length frequency by fishing season (panels).,supporting check / sensitivity,copied
+Figure A.11,appendix,Appendix,F05_bhattacharya_overall,G:\Research_Projects\Mphil\Output_Observers\figures,Bhattacharya plot: length modes.,supporting check / sensitivity,copied
+Figure A.12,appendix,Appendix,F06_box_fishing_season,G:\Research_Projects\Mphil\Output_Observers\figures,Fork length by fishing season (boxes).,supporting check / sensitivity,copied
+Figure A.13,appendix,Appendix,F07_box_monsoon_season,G:\Research_Projects\Mphil\Output_Observers\figures,Fork length by monsoon season (boxes).,supporting check / sensitivity,copied
+Figure A.14,appendix,Appendix,F04_LF_by_province,G:\Research_Projects\Mphil\Output_Observers\figures,Fork length frequency by province.,supporting check / sensitivity,copied
+Figure A.15,appendix,Appendix,F08_box_province,G:\Research_Projects\Mphil\Output_Observers\figures,Fork length by province.,supporting check / sensitivity,copied
+Figure A.16,appendix,Appendix,F09_ecdf_province,G:\Research_Projects\Mphil\Output_Observers\figures,Cumulative length distributions by province.,supporting check / sensitivity,copied
+Figure A.17,appendix,Appendix,F15_LF_by_fishing_method,G:\Research_Projects\Mphil\Output_Observers\figures,Fork length by fishing method.,supporting check / sensitivity,copied
+Figure A.18,appendix,Appendix,F16_method_share_by_season,G:\Research_Projects\Mphil\Output_Observers\figures,Fishing method share by season.,supporting check / sensitivity,copied
+Figure A.19,appendix,Appendix,F20_trend_vessel_turnover,G:\Research_Projects\Mphil\Output_Observers\figures,"Mean length by season: all vessels, core vessels and within-vessel trend.",supporting check / sensitivity,copied
+Figure A.20,appendix,Appendix,M01_positions_by_size_class,G:\Research_Projects\Mphil\Output_Observers\maps,Positions of measured yellowfin by size category.,supporting check / sensitivity,copied
+Figure A.21,appendix,Appendix,M02_hotspot_records,G:\Research_Projects\Mphil\Output_Observers\maps,Yellowfin catch records per 0.5° cell.,supporting check / sensitivity,copied
+Figure A.22,appendix,Appendix,M02b_hotspot_records_without_uncertain_positions,G:\Research_Projects\Mphil\Output_Observers\maps,As M02 without uncertain positions.,supporting check / sensitivity,copied
+Figure A.23,appendix,Appendix,C_M05_mean_FL_1deg,G:\Research_Projects\Mphil\Output_Observers\maps,Mean fork length per 1° cell (IOTC grid).,supporting check / sensitivity,copied
+Figure A.24,appendix,Appendix,C_M06_pct_juveniles_1deg,G:\Research_Projects\Mphil\Output_Observers\maps,Juvenile % per 1° cell (IOTC grid).,supporting check / sensitivity,copied
+Figure A.25,appendix,Appendix,C_M08_size_categories_5deg,G:\Research_Projects\Mphil\Output_Observers\maps,Size categories per 5° cell (IOTC size grid).,supporting check / sensitivity,copied
+Figure A.26,appendix,Appendix,R07_F01_K_scan_TropFishR,G:\Research_Projects\Mphil\Output_R\figures,ELEFAN K-scan (TropFishR).,supporting check / sensitivity,copied
+Figure A.27,appendix,Appendix,R07_F04_restructured_LFQ_Farley_growth,G:\Research_Projects\Mphil\Output_R\figures,Restructured length frequencies with Farley growth.,supporting check / sensitivity,copied
+Figure A.28,appendix,Appendix,A_F01_growth_curves_age,G:\Research_Projects\Mphil\Output_Observers\figures,Published growth curves used for ageing.,supporting check / sensitivity,copied
+Figure A.29,appendix,Appendix,A_F02_catch_at_age_by_fishing_season,G:\Research_Projects\Mphil\Output_Observers\figures,Catch-at-age by fishing season.,supporting check / sensitivity,copied
+Figure A.30,appendix,Appendix,A_M01_mean_age_1deg,G:\Research_Projects\Mphil\Output_Observers\maps,Mean age per 1° cell.,supporting check / sensitivity,copied
+Figure A.31,appendix,Appendix,A_M02_pct_age0_1deg,G:\Research_Projects\Mphil\Output_Observers\maps,Age-0 % per 1° cell.,supporting check / sensitivity,copied
+Figure A.32,appendix,Appendix,H_F02_probability_of_capture,G:\Research_Projects\Mphil\Output_Observers\figures,Probability of capture by length.,supporting check / sensitivity,copied
+Figure A.33,appendix,Appendix,H_F03_Z_by_fishing_season,G:\Research_Projects\Mphil\Output_Observers\figures,Z by fishing season (steady state assumed within each season).,supporting check / sensitivity,copied
+Figure A.34,appendix,Appendix,R14_BLICC_MAIN_residuals,G:\Research_Projects\Mphil\Output_R\figures,BLICC main run residuals.,supporting check / sensitivity,copied
+Figure A.35,appendix,Appendix,F10_froese_indicators,G:\Research_Projects\Mphil\Output_Observers\figures,Froese indicators on the length frequency.,supporting check / sensitivity,copied
+Figure A.36,appendix,Appendix,C_F01_cpue_by_fishing_season,G:\Research_Projects\Mphil\Output_Observers\figures,Nominal CPUE by fishing season.,supporting check / sensitivity,copied
+Figure A.37,appendix,Appendix,C_F02_cpue_by_month,G:\Research_Projects\Mphil\Output_Observers\figures,Nominal CPUE by month.,supporting check / sensitivity,copied
+Figure A.38,appendix,Appendix,C_F04_juveniles_and_mature_per_set_by_season,G:\Research_Projects\Mphil\Output_Observers\figures,Juveniles and mature fish per set by season.,supporting check / sensitivity,copied
+Figure A.39,appendix,Appendix,C_M04_juveniles_per_1000_sets_1deg,G:\Research_Projects\Mphil\Output_Observers\maps,Juveniles per set per 1° cell.,supporting check / sensitivity,copied
+Figure A.40,appendix,Appendix,W_F01_length_weight,G:\Research_Projects\Mphil\Output_Observers\figures,Crew-recorded weight vs length (data-quality check).,supporting check / sensitivity,copied
+Figure A.41,appendix,Appendix,W_F02_weight_crosscheck,G:\Research_Projects\Mphil\Output_Observers\figures,Recorded vs predicted weight per fish.,supporting check / sensitivity,copied
+Figure A.42,appendix,Appendix,W_F04_length_and_weight_by_record_size,G:\Research_Projects\Mphil\Output_Observers\figures,Length and weight by number of fish per record.,supporting check / sensitivity,copied
+Figure A.43,appendix,Appendix,L01_F01_samples_per_month,G:\Research_Projects\Mphil\Output_Lab\Figures,Laboratory samples per month.,supporting check / sensitivity,copied
+Figure A.44,appendix,Appendix,L02_F02_girth_height,G:\Research_Projects\Mphil\Output_Lab\Figures,Girth and body height vs length.,supporting check / sensitivity,copied
+Figure A.45,appendix,Appendix,L03_F02_LWR_by_sex,G:\Research_Projects\Mphil\Output_Lab\Figures,Laboratory LWR by sex.,supporting check / sensitivity,copied
+Figure A.46,appendix,Appendix,L03_F04_FultonK_by_month,G:\Research_Projects\Mphil\Output_Lab\Figures,Fulton's K by month.,supporting check / sensitivity,copied
+Figure A.47,appendix,Appendix,L04_F04_gonad_length_index_month,G:\Research_Projects\Mphil\Output_Lab\Figures,Gonad length index by month.,supporting check / sensitivity,copied
+Figure A.48,appendix,Appendix,L04_F05_maturity_ogive,G:\Research_Projects\Mphil\Output_Lab\Figures,Maturity ogive (indicative: 14 mature fish).,supporting check / sensitivity,copied
+Figure A.49,appendix,Appendix,L04_F06_age_of_lab_fish,G:\Research_Projects\Mphil\Output_Lab\Figures,Age of laboratory fish (Farley growth).,supporting check / sensitivity,copied
+Figure A.50,appendix,Appendix,L_F01_auximetric_plot,G:\Research_Projects\Mphil\Output_Observers\figures,Auximetric plot.,supporting check / sensitivity,copied
+,not used,,F17_nominal_cpue_by_fishing_season,G:\Research_Projects\Mphil\Output_Observers\figures,,duplicate of C_F01 (script 12),
+,not used,,L_F04_length_weight_b_comparison,G:\Research_Projects\Mphil\Output_Observers\figures,,observer b from crew weights; L05_F02 (laboratory) used,
+,not used,,W_F03_condition_by_month,G:\Research_Projects\Mphil\Output_Observers\figures,,crew-estimated weights: not biological condition,
+,not used,,A_M03_mean_age_comparison_growth_1deg,G:\Research_Projects\Mphil\Output_Observers\maps,,growth sensitivity: A_F04 covers it,
+,not used,,C_M02_cpue_kg_1deg,G:\Research_Projects\Mphil\Output_Observers\maps,,crew-estimated weights (biased low); C_M03 numbers used,
+,not used,,R04_F01_length_frequency,G:\Research_Projects\Mphil\Output_R\figures,,R validation copy of a Python figure,
+,not used,,R05_F01_length_model_adjusted_means_by_season,G:\Research_Projects\Mphil\Output_R\figures,,R validation copy of a Python figure,
+,not used,,R07_F03_K_sensitivity_bin_MA_TropFishR,G:\Research_Projects\Mphil\Output_R\figures,,ELEFAN detail; R07_F02 shows the point,
+,not used,,R07b_F01_catch_at_age_by_growth_curve,G:\Research_Projects\Mphil\Output_R\figures,,R copy of A_F04,
+,not used,,R08_F01_length_weight_single_fish,G:\Research_Projects\Mphil\Output_R\figures,,R validation copy of a Python figure,
+,not used,,R09_F01_catch_curve_MAIN,G:\Research_Projects\Mphil\Output_R\figures,,R validation copy of a Python figure,
+,not used,,R10_F01_froese_indicators,G:\Research_Projects\Mphil\Output_R\figures,,R validation copy of a Python figure,
+,not used,,R12_F01_standardised_cpue,G:\Research_Projects\Mphil\Output_R\figures,,R validation copy of a Python figure,
+,not used,,R14_BLICC_S1_dome_fit,G:\Research_Projects\Mphil\Output_R\figures,,summarised in H_F05,
+,not used,,R14_BLICC_S1_dome_residuals,G:\Research_Projects\Mphil\Output_R\figures,,summarised in H_F05,
+,not used,,R14_BLICC_S1_dome_selectivity,G:\Research_Projects\Mphil\Output_R\figures,,summarised in H_F05,
+,not used,,R14_BLICC_S2_unweighted_fit,G:\Research_Projects\Mphil\Output_R\figures,,summarised in H_F05,
+,not used,,R14_BLICC_S2_unweighted_residuals,G:\Research_Projects\Mphil\Output_R\figures,,summarised in H_F05,
+,not used,,R14_BLICC_S2_unweighted_selectivity,G:\Research_Projects\Mphil\Output_R\figures,,summarised in H_F05,
+,not used,,R14_BLICC_S3_Linf_Oman_fit,G:\Research_Projects\Mphil\Output_R\figures,,summarised in H_F05,
+,not used,,R14_BLICC_S3_Linf_Oman_residuals,G:\Research_Projects\Mphil\Output_R\figures,,summarised in H_F05,
+,not used,,R14_BLICC_S3_Linf_Oman_selectivity,G:\Research_Projects\Mphil\Output_R\figures,,summarised in H_F05,
+,not used,,R14_BLICC_S4_Mk_low_fit,G:\Research_Projects\Mphil\Output_R\figures,,summarised in H_F05,
+,not used,,R14_BLICC_S4_Mk_low_residuals,G:\Research_Projects\Mphil\Output_R\figures,,summarised in H_F05,
+,not used,,R14_BLICC_S4_Mk_low_selectivity,G:\Research_Projects\Mphil\Output_R\figures,,summarised in H_F05,
+,not used,,R14_BLICC_S5_Mk_high_fit,G:\Research_Projects\Mphil\Output_R\figures,,summarised in H_F05,
+,not used,,R14_BLICC_S5_Mk_high_residuals,G:\Research_Projects\Mphil\Output_R\figures,,summarised in H_F05,
+,not used,,R14_BLICC_S5_Mk_high_selectivity,G:\Research_Projects\Mphil\Output_R\figures,,summarised in H_F05,
+,not used,,R14_BLICC_S6_L50_75_fit,G:\Research_Projects\Mphil\Output_R\figures,,summarised in H_F05,
+,not used,,R14_BLICC_S6_L50_75_residuals,G:\Research_Projects\Mphil\Output_R\figures,,summarised in H_F05,
+,not used,,R14_BLICC_S6_L50_75_selectivity,G:\Research_Projects\Mphil\Output_R\figures,,summarised in H_F05,
+,not used,,R14_BLICC_S7_period1_fit,G:\Research_Projects\Mphil\Output_R\figures,,summarised in H_F05,
+,not used,,R14_BLICC_S7_period1_residuals,G:\Research_Projects\Mphil\Output_R\figures,,summarised in H_F05,
+,not used,,R14_BLICC_S7_period1_selectivity,G:\Research_Projects\Mphil\Output_R\figures,,summarised in H_F05,
+,not used,,R14_BLICC_S8_period2_fit,G:\Research_Projects\Mphil\Output_R\figures,,summarised in H_F05,
+,not used,,R14_BLICC_S8_period2_residuals,G:\Research_Projects\Mphil\Output_R\figures,,summarised in H_F05,
+,not used,,R14_BLICC_S8_period2_selectivity,G:\Research_Projects\Mphil\Output_R\figures,,summarised in H_F05,
+,not used,,RL_F01_SFL_from_CFL,G:\Research_Projects\Mphil\Output_R\figures,,R validation copy of a Python figure,
+,not used,,RL_F02_maturity_ogive_Both_sexes,G:\Research_Projects\Mphil\Output_R\figures,,R validation copy of a Python figure,
+,not used,,L02_F03_body_shape_by_month,G:\Research_Projects\Mphil\Output_Lab\Figures,,morphometrics detail (table only),
