@@ -1,0 +1,8 @@
+pandas>=2.0
+numpy>=1.24
+scipy>=1.10
+matplotlib>=3.7
+openpyxl>=3.1
+geopandas>=0.14   # optional: maps and maritime zones only
+joblib>=1.2       # optional: script 07 bootstrap on several processor cores (faster)
+python-pptx>=0.6  # optional: slides/make_figure_slides.py only

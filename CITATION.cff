@@ -1,0 +1,22 @@
+cff-version: 1.2.0
+message: "If you use this code, please cite it as below and cite the thesis."
+title: "Yellowfin tuna length frequency in Pakistan's tuna gillnet fishery: analysis code"
+authors:
+  - family-names: Razzaque
+    given-names: Shoaib Abdul
+    affiliation: "Institute of Marine Science, University of Karachi; WWF-Pakistan"
+version: 1.1.0
+date-released: 2026-12-29
+license: MIT
+repository-code: "https://github.com/[ADD: GitHub user name]/yellowfin-thesis-analysis"
+keywords: [yellowfin tuna, Thunnus albacares, gillnet, length frequency, crew-based observers, Pakistan, Arabian Sea, IOTC]
+preferred-citation:
+  type: thesis
+  authors:
+    - family-names: Razzaque
+      given-names: Shoaib Abdul
+  title: "Length frequency of the yellowfin tuna: assessment of third-party observations on gillnet tuna fisheries of Pakistan"
+  thesis-type: "M.Phil. thesis"
+  institution:
+    name: "Institute of Marine Science, University of Karachi"
+  year: 2026

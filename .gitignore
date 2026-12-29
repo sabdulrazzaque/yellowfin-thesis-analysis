@@ -1,0 +1,43 @@
+# ---- Data: WWF-Pakistan observer and laboratory data are NOT public ----
+Shared_Data/*
+!Shared_Data/README.md
+Output_Observers/
+Output_Lab/
+Output_R/
+*.xlsx
+!figures/Thesis_figures/Thesis_figure_list.xlsx
+*.xls
+*.pkl
+*.parquet
+*.feather
+*.rds
+*.RData
+*.Rhistory
+*.sqlite
+*.db
+Scripts_Observers/vessel_list.txt
+
+# ---- Thesis document and large binaries ----
+Thesis_doc/
+*.docx
+*.pptx
+*.pdf
+
+# ---- Python ----
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+YFT_envi/
+.venv/
+venv/
+
+# ---- R / renv ----
+R_Analysis/renv/library/
+R_Analysis/renv/staging/
+R_Analysis/renv/local/
+.Rproj.user/
+
+# ---- System ----
+.DS_Store
+Thumbs.db
+desktop.ini
