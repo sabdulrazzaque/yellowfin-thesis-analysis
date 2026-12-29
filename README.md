@@ -165,7 +165,7 @@ If you use this code, please cite the thesis:
 
 > Razzaque, S. A. (2026). *Length frequency of the yellowfin tuna: assessment of third-party observations on gillnet tuna fisheries of Pakistan* [M.Phil. thesis]. Institute of Marine Science, University of Karachi.
 
-and the repository (see `CITATION.cff`).
+and the repository (see `sabdulrazzaque`).
 
 ## Licence
 
