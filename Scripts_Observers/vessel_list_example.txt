@@ -1,0 +1,4 @@
+# Copy to vessel_list.txt and replace with the real registration numbers.
+# One vessel per line; alternative spellings of the same vessel after commas.
+BFD-00001
+BFD-00002, BDF-00002

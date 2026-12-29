@@ -1,0 +1,52 @@
+digraph G {
+  graph [rankdir=TB, fontname="Helvetica", fontsize=13, nodesep=0.35, ranksep=0.45, bgcolor="white", pad=0.3,
+         label="Analysis flow: yellowfin tuna length frequency, Pakistan tuna gillnet fishery (M.Phil. thesis, University of Karachi)", labelloc=t, fontsize=16];
+  node  [shape=box, style="rounded,filled", fontname="Helvetica", fontsize=10.5, color="#5b6b7a", fillcolor="#ffffff", penwidth=1.1, margin="0.12,0.06"];
+  edge  [color="#5b6b7a", arrowsize=0.7, penwidth=1.0, fontname="Helvetica"];
+
+  subgraph cluster_in { label="Input data (WWF-Pakistan; not public)"; style="rounded,dashed"; color="#999999"; fontsize=12;
+    OBS [label="Crew-based observer database\nAug 2012 – May 2018\n30 vessels · 417 trips · 10,931 sets", shape=cylinder, fillcolor="#eef1f4"];
+    LAB [label="Port sampling, Karachi Fish Harbour\nSep 2025 – May 2026\n1,898 yellowfin", shape=cylinder, fillcolor="#eef1f4"];
+    LYR [label="Marine Regions layers\nEEZ · 12 nm · 24 nm\nIOTC 1° / 5° grids", shape=cylinder, fillcolor="#eef1f4"];
+  }
+
+  subgraph cluster_lab { label="Laboratory analysis · Python (Scripts_Lab)"; style="rounded,filled"; fillcolor="#f3f7ee"; color="#9bb07a"; fontsize=12;
+    L01 [label="L01 cleaning, QC"]; L02 [label="L02 curved → straight FL\ngirth, height"]; L03 [label="L03 length–weight\ncondition"];
+    L04 [label="L04 sex ratio, maturity,\nGSI, indicative L50"]; L04b [label="L04b lab values in\nconfig current?", shape=diamond, fillcolor="#ffffff", fontsize=9.5];
+    L01 -> L02 -> L03 -> L04 -> L04b;
+  }
+  subgraph cluster_lab2 { label="Laboratory, part 2 · Python (after observer script 01)"; style="rounded,filled"; fillcolor="#f3f7ee"; color="#9bb07a"; fontsize=12;
+    L05 [label="L05 lab vs observer weights,\npublished LWRs"]; L06 [label="L06 lab summary tables"];
+    L05 -> L06;
+  }
+
+  subgraph cluster_obs { label="Observer analysis · Python (Scripts_Observers)"; style="rounded,filled"; fillcolor="#eef4fa"; color="#7f9cba"; fontsize=12;
+    S00 [label="00 map layers"]; S01 [label="01 cleaning, QC, FL conversion,\ncatch weights", penwidth=1.8];
+    S02 [label="02 coverage, effort"]; S03 [label="03 fishing methods"];
+    S04 [label="04 length frequency\n(Objective 1)", penwidth=1.8]; S05 [label="05 tests, length model,\ntrend (Objective 3)"];
+    S06 [label="06 maps, hotspots\n(Objective 3)"]; S07 [label="07 ELEFAN growth\n07b age (Objective 2)"];
+    S08 [label="08 reported vs\nlength-based weight"]; S09 [label="09 catch curve\nZ · M · F · E"];
+    S10 [label="10 Froese / ICES\nindicators"]; S11 [label="11 published studies"]; S12 [label="12 CPUE,\nIOTC grid tables"];
+    S13 [label="13 Chapter 4 summary"];
+    S00 -> S01; S01 -> {S02 S03 S04 S06 S08 S12}; S04 -> {S05 S07 S10}; S07 -> S09 -> S11 -> S13;
+  }
+
+  subgraph cluster_r { label="Independent checks and Bayesian model · R (R_Analysis/R_checks)"; style="rounded,filled"; fillcolor="#fbf3ea"; color="#c79a63"; fontsize=12;
+    EXP [label="export_for_R.py\ndata (parquet) + settings (json)"];
+    RCH [label="R01–R13, RL\nrecalculate every main number"]; R07 [label="R07 ELEFAN\n(TropFishR)"];
+    R14 [label="R14 BLICC\nF/K · selectivity · SPR (Stan)"]; R99 [label="R99 Python vs R\n1,559 matched · 0 differed", penwidth=1.8];
+    EXP -> {RCH R07 R14}; {RCH R07 R14} -> R99;
+  }
+
+  subgraph cluster_fin { label="Final step · Python"; style="rounded,filled"; fillcolor="#f4f0f8"; color="#9d86b8"; fontsize=12;
+    F11 [label="11 and 13 again\n(use R results)"]; F14 [label="14 thesis figure set\n95 figures + list"];
+    F11 -> F14;
+  }
+
+  THESIS [label="Thesis: Chapters 3–5, Appendices A–B", shape=note, fillcolor="#fffbe6", color="#b8a35a", fontsize=11.5];
+
+  OBS -> S01; LAB -> L01; LYR -> S00;
+  L04b -> S01 [label=" conversion + LWR", fontsize=9, fontcolor="#5b7a3a", color="#7a9a52", penwidth=1.4];
+  S01 -> L05 [style=dashed]; S13 -> EXP; L06 -> EXP;
+  R07 -> F11; R14 -> F14; R99 -> F14; F14 -> THESIS;
+}
